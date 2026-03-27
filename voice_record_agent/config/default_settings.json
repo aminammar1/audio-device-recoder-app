@@ -1,0 +1,17 @@
+{
+  "backend": "windows-dshow",
+  "ffmpeg_path": "ffmpeg",
+  "device_name": "",
+  "playback_device_name": "",
+  "auto_switch_playback": false,
+  "sample_rate": 48000,
+  "channels": 2,
+  "default_format": "wav",
+  "output_dir": "output",
+  "logs_dir": "logs",
+  "state_file": ".capture_state.json",
+  "mp3_bitrate": "320k",
+  "wav_codec": "pcm_s24le",
+  "stop_timeout_seconds": 10,
+  "max_record_seconds": 10
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-record-agent"
+version = "0.1.0"
+description = "ASCII Windows CLI for recording playback audio with FFmpeg and VB-Cable"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Mohamed Amine Ammar" }
+]
+dependencies = []
+
+[project.scripts]
+voice-record-agent = "voice_record_agent.cli.app:main"
+
+[tool.setuptools.packages.find]
+include = ["voice_record_agent*"]

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+logs/
+output/
+tools/
+
+.capture_state.json
+
+.DS_Store
+Thumbs.db
